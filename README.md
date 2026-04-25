@@ -2,7 +2,7 @@
 
 # Hi there, I'm Mohsin Khan 👋
 
-### Full Stack Developer | Linux and OSS Enthusiast | .NET & Next.js
+### Full Stack Developer | Linux and OSS Enthusiast
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=donatedsalt&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="donatedsalt" />
@@ -10,8 +10,9 @@
 
 <p align="center">
  🔭 Currently working on a <b>School Management System</b> (ASP.NET Core) <br />
- 🌱 Learning <b>Software Design Patterns</b> & Advanced <b>DevOps</b> <br />
- ⚡ Fun fact: <b>I use Arch BTW</b> 🐧
+ 🌱 Learning idk anymore 🥲 <br />
+ ⚡ Fun fact: <b>I use Arch BTW</b> 🐧 <br />
+ 😊 VS code (electron app) hater
 </p>
 
 <br/>
